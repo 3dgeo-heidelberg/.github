@@ -27,6 +27,10 @@ Here, we host and maintain our open-source software, public documentations and e
     <td><a href="https://github.com/3dgeo-heidelberg/pytreedb"><img src="https://github.com/user-attachments/assets/869b31a9-6b22-489a-b29c-6a5f07394164" alt="pytreedb Logo" width=150></a></td>
     <td>Python library for the storage and sharing of single tree-based point clouds (incl. REST API and web frontend), see our web frontend instance https://pytreedb.geog.uni-heidelberg.de/ </td>
   </tr>
+  <tr>
+    <td><a href="https://github.com/3dgeo-heidelberg/4dgeo"><img src="https://github.com/user-attachments/assets/e5a718be-1ed2-4bf8-ba3b-13f22dca8e3d" alt="4DGeo Logo" width=150></a></td>
+    <td>4DGeo Dashboard for visualizing the results of change analysis in environmental point clouds, see our web instance https://3dgeo-heidelberg.github.io/4DGeo/ </td>
+  </tr>
 </table>
 
 ## Documentation
@@ -63,4 +67,5 @@ Here, we host and maintain our open-source software, public documentations and e
     <td> <a href="https://github.com/3dgeo-heidelberg/etrainee">3dgeo-heidelberg/etrainee</a> </td>
   </tr>
 </table>
+
 
