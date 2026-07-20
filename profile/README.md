@@ -13,7 +13,7 @@ Here, we host and maintain our open-source software, public documentations and e
   </tr>
   <tr>
     <td><a href="https://github.com/3dgeo-heidelberg/helios"><img src="https://github.com/user-attachments/assets/c2b7da5f-6224-4b1a-88e6-c8d26eb614a2" alt="HELIOS Logo" width=150></a></td>
-    <td>Python library / command line tool for high-fidelity LiDAR Simulation (Virtual Laser Scanning) </td>
+    <td>Python library / command line tool for high-fidelity LiDAR Simulation (Virtual Laser Scanning) - Documentation at https://heliospp.readthedocs.io/</td>
   </tr>
   <tr>
     <td><a href="https://github.com/3dgeo-heidelberg/py4dgeo"><img src="https://github.com/user-attachments/assets/f02271b3-4671-4d5a-9091-98da78b8ecbc" alt="py4dgeo Logo" width=150></a></td>
@@ -48,7 +48,7 @@ Here, we host and maintain our open-source software, public documentations and e
   </tr>
   <tr>
     <td><a href="https://3dgeo-heidelberg.github.io/vls-4d/"><img src="https://github.com/user-attachments/assets/a3bd6277-7861-4bec-a1ba-07b5b20355f9" alt="VLS-4D teaser" width=150></a></td>
-    <td> Showcase of the concept of virtual laser scanning of dynamic scenes (VLS-4D), incl. example notebooks </td>
+    <td> Showcase of the concept of virtual laser scanning of dynamic scenes (VLS-4D), incl. example notebooks: https://3dgeo-heidelberg.github.io/vls-4d/ </td>
     <td> <a href="https://github.com/3dgeo-heidelberg/vls-4d">3dgeo-heidelberg/vls-4d</a> </td>
   </tr>
 </table>
@@ -63,8 +63,18 @@ Here, we host and maintain our open-source software, public documentations and e
   </tr>
   <tr>
     <td><a href="https://3dgeo-heidelberg.github.io/etrainee/"><img src="https://github.com/user-attachments/assets/45e4f78f-bea4-4456-a1be-1394f5405f10" alt="ETRAINEE Logo" width=150></a></td>
-    <td> Open e-learning course on time series analysis in remote sensing for understanding human-environment interactions </td>
+    <td> Open e-learning course on time series analysis in remote sensing for understanding human-environment interactions: https://3dgeo-heidelberg.github.io/etrainee/</td>
     <td> <a href="https://github.com/3dgeo-heidelberg/etrainee">3dgeo-heidelberg/etrainee</a> </td>
+  </tr>
+  <tr>
+    <td><a href="https://3dgeo-heidelberg.github.io/py4dgeo-tutorial/"><img src="https://github.com/user-attachments/assets/f02271b3-4671-4d5a-9091-98da78b8ecbc" alt="py4dgeo Logo" width=150></a></td>
+    <td> Open-source Scientific Software py4dgeo for Change Analysis in 3D/4D Point Clouds (Tutorial session at the ISPRS Congress 2026): https://3dgeo-heidelberg.github.io/py4dgeo-tutorial/ </td>
+    <td> <a href="https://github.com/3dgeo-heidelberg/py4dgeo-tutorial">3dgeo-heidelberg/py4dgeo-tutorial</a> </td>
+  </tr>
+  <tr>
+    <td><a href="https://3dgeo-heidelberg.github.io/trail-groundfiltering/"><img src="https://github.com/user-attachments/assets/54b1a69e-0da6-4b4d-a49b-f35f485f941e" alt="" width=150></a></td>
+    <td> TRAIL Workshop on Archaeological Ground Point Filtering of LiDAR Point Clouds (TRAIL meeting 2025): https://3dgeo-heidelberg.github.io/trail-groundfiltering/ </td>
+    <td> <a href="https://github.com/3dgeo-heidelberg/trail-groundfiltering">3dgeo-heidelberg/trail-groundfiltering</a> </td>
   </tr>
 </table>
 
