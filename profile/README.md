@@ -53,7 +53,7 @@ Here, we host and maintain our open-source software, public documentations and e
   </tr>
 </table>
 
-## Teaching
+## Open Educational Resources
 
 <table style="width: 100%;">
   <tr>
