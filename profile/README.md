@@ -31,6 +31,10 @@ Here, we host and maintain our open-source software, public documentations and e
     <td><a href="https://github.com/3dgeo-heidelberg/4dgeo"><img src="https://github.com/user-attachments/assets/e5a718be-1ed2-4bf8-ba3b-13f22dca8e3d" alt="4DGeo Logo" width=150></a></td>
     <td>4DGeo Dashboard for visualizing the results of change analysis in environmental point clouds, see our web instance https://3dgeo-heidelberg.github.io/4DGeo/ </td>
   </tr>
+  <tr>
+    <td><a href="https://github.com/3dgeo-heidelberg/pcfingerprint"><img src="https://github.com/user-attachments/assets/c3650dab-b5f5-480d-9d0b-624128b5ba54" alt="pcfingerprint logo" width=150></a></td>
+    <td>Python package for fitness-for-purpose and realism assessment of simulated laser scanning point clouds and for general point cloud comparison</td>
+  </tr>
 </table>
 
 ## Documentation
